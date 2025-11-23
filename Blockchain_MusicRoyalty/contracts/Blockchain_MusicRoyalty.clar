@@ -60,7 +60,6 @@
         added-timestamp: uint
     }
 )
-
 ;; Royalty Splits Configuration
 (define-map royalty-splits
     { song-id: uint, split-id: uint }
