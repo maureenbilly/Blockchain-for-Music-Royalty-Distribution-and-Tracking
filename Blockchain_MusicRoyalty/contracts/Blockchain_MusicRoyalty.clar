@@ -216,7 +216,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new song
 (define-public (register-song
     (title (string-ascii 200))
