@@ -486,7 +486,6 @@
         (ok total-to-claim)
     )
 )
-
 ;; Direct royalty payment (for licensing, sync deals, etc.)
 (define-public (pay-royalties
     (song-id uint)
