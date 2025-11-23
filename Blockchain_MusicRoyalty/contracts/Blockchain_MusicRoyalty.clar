@@ -559,7 +559,6 @@
         (ok true)
     )
 )
-
 ;; Revoke license
 (define-public (revoke-license (song-id uint) (licensee principal))
     (let
