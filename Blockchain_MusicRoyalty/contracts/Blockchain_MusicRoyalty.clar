@@ -116,7 +116,6 @@
         registered-timestamp: uint
     }
 )
-
 ;; Licensing Agreements
 (define-map licenses
     { song-id: uint, licensee: principal }
