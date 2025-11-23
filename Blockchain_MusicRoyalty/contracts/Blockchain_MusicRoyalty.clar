@@ -374,7 +374,6 @@
         (ok true)
     )
 )
-
 ;; Record a play/stream
 (define-public (record-play
     (song-id uint)
